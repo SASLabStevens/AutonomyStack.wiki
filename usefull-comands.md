@@ -16,3 +16,10 @@ run
 ```
 $ docker run --rm --privileged multiarch/qemu-user-static --reset -p yes
 ```
+mkdir -p ~/voxl_test_ws/src && cd ~/voxl_test_ws
+
+catkin init
+
+```
+
+```
