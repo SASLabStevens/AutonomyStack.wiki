@@ -41,3 +41,12 @@ or
 voxl-docker -i roskinetic-xenial:v1.0
 ```
 for the details of `voxl-docker`, check out [voxl-docker.sh](https://gitlab.com/voxl-public/support/voxl-docker/-/blob/master/files/voxl-docker.sh) in the [voxl-docker repo](https://gitlab.com/voxl-public/support/voxl-docker).
+
+
+
+## Docker build - multi-arch
+
+Jetson and Voxl have an `arm64` architecture while our developing computer is amd64.
+How to build on `amd64` and deploy on arm64 ?
+
+Solutions: 
