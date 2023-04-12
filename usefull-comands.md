@@ -46,7 +46,56 @@ for the details of `voxl-docker`, check out [voxl-docker.sh](https://gitlab.com/
 
 ## Docker build - multi-arch
 
-Jetson and Voxl have an `arm64` architecture while our developing computer is amd64.
+Jetson and VOXL have an `arm64` architecture while our developing computer is amd64.
 How to build on `amd64` and deploy on arm64 ?
 
-Solutions: 
+Solutions: see (here)[https://docs.docker.com/build/building/multi-platform/]
+
+- using (QEMU)[https://www.stereolabs.com/docs/docker/building-arm-container-on-x86/] to build on your workstation (`x86_64` platform) and run it on an NVIDIA Jetson or VOXL with ARM architecture.
+- Multi-arch builds and Github actions for CI: `docker manifest` or `docker buildx`. See [here](https://www.docker.com/blog/multi-arch-build-and-images-the-simple-way/) for instructions and comparisons. 
+- Multi-arch builds and Github actions for CI. [here](https://www.docker.com/blog/multi-arch-build-what-about-gitlab-ci/)
+
+se also, [Use Docker to build Docker images](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html) and [IBM GitLab CI](https://developer.ibm.com/tutorials/build-multi-architecture-x86-and-power-container-images-using-gitlab/) and [.gitlab-ci.yml gist](https://gist.github.com/oofnikj/92b705cf6de4df92bdd55c86d0c54e4a)
+
+
+
+
+in voxl:
+```
+/ # docker version
+Client:
+ Version:      1.9.0
+ API version:  1.21
+ Go version:   go1.6.2
+ Git commit:   76d6bc9-dirty
+ Built:        Wed Aug 28 17:05:35 UTC 2019
+ OS/Arch:      linux/arm64
+Cannot connect to the Docker daemon. Is the docker daemon running on this host?
+```
+and
+
+```
+/ # voxl-version
+cat: /etc/modalai/voxl-software-bundle-version.txt: No such file or directory
+--------------------------------------------------------------------------------
+system-image:    ModalAI 3.6.0 BUILDER: ekatzfey BUILD_TIME: 2022-02-28_23:47
+kernel:          #1 SMP PREEMPT Mon Feb 28 23:55:47 UTC 2022 3.18.71-perf
+factory-bundle:  1.0.1 (Yocto installation)
+--------------------------------------------------------------------------------
+architecture:    aarch64
+processor:       apq8096
+os:              GNU/Linux
+--------------------------------------------------------------------------------
+voxl-suite:
+Package: voxl-suite
+Version: 0.5.0
+Depends: libjpeg_turbo (>= 9.0.4), libmodal_exposure (>= 0.0.2), libmodal_json (>= 0.3.6), libmodal_pipe (>= 2.1.1), librc_math (>= 1.1.5), libvoxl_cutils (>= 0.0.2), libvoxl_io (>= 0.5.4), mavlink-camera-manager (>= 0.0.2), mongoose (>= 7.3.0), opencv (>= 4.5.2-2), openmp (>= 10.0.2), voxl-camera-calibration (>= 0.1.1), voxl-camera-server (>= 0.8.1), voxl-cpu-monitor (>= 0.2.0), voxl-dfs-server (>= 0.2.2), voxl-docker-support (>= 1.1.3), voxl-gphoto2 (>= 0.0.5), voxl-imu-server (>= 0.9.1), voxl-mavlink (>= 0.0.2), voxl-modem (>= 0.12.0), voxl-mpa-tools (>= 0.3.6), voxl-nodes (>= 0.2.0), voxl-portal (>= 0.1.2), voxl-qvio-server (>= 0.3.4), voxl-streamer (>= 0.2.6), voxl-tag-detector (>= 0.0.2), voxl-tflite (>= 2.2.3), voxl-tflite-server (>= 0.1.5), voxl-utils (>= 0.8.4), voxl-vision-px4 (>= 0.9.5), voxl-vpn (>= 0.0.3)
+Status: install user installed
+Architecture: all
+Installed-Time: 236
+
+--------------------------------------------------------------------------------
+/ # 
+```
+
+voxl suite version 0.5 has docker engine ver. [1.9.0](https://docs.docker.com/engine/release-notes/prior-releases/#190-2015-11-03) (2015) 
