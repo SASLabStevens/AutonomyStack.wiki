@@ -4,6 +4,13 @@
 
 `systemctl restart voxl-vision-px4`
 
+
+## copy and paste into voxl
+```
+scp sth.txt root@172.16.0.30:~/catkin_ws
+```
+adb
+
 details in [voxl-vision-px4](https://docs.modalai.com/voxl-m500-user-guide-px4/#connect-m500-to-qgroundcontrol)
 
 ## voxl-docker
