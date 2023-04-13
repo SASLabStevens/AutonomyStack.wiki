@@ -75,7 +75,7 @@ scp docker/neoros.tar.gz root@172.16.0.30:/data/docker
 # when it's done move to the voxl
 ```
 
-in host:
+in voxl:
 ```
 voxl:/data/docker$ docker load -i neoros.tar.gz
 # takes time, up to 20 mins
