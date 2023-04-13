@@ -65,7 +65,24 @@ Solutions: see (here)[https://docs.docker.com/build/building/multi-platform/]
 se also, [Use Docker to build Docker images](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html) and [IBM GitLab CI](https://developer.ibm.com/tutorials/build-multi-architecture-x86-and-power-container-images-using-gitlab/) and [.gitlab-ci.yml gist](https://gist.github.com/oofnikj/92b705cf6de4df92bdd55c86d0c54e4a)
 
 
+## save from host and load on VOXL
 
+in host:
+```
+docker save neoros:v0 | gzip > neoros.tar.gz
+# when it's done run the following
+scp docker/neoros.tar.gz root@172.16.0.30:/data/docker
+# when it's done move to the voxl
+```
+
+in host:
+```
+voxl:/data/docker$ docker load -i neoros.tar.gz
+# takes time, up to 20 mins
+docker run -it --rm --privileged --net=host --name rosnoetic -v /home/root:/root/yoctohome/:rw -w /root/ neoros:v0 /bin/bash
+# /bin/bash: /bin/bash: cannot execute binary file
+```
+running without `/bin/bash` works.
 
 in voxl:
 ```
