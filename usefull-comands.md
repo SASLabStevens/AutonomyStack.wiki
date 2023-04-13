@@ -54,13 +54,13 @@ for the details of `voxl-docker`, check out [voxl-docker.sh](https://gitlab.com/
 ## Docker build - multi-arch
 
 Jetson and VOXL have an `arm64` architecture while our developing computer is amd64.
-How to build on `amd64` and deploy on arm64 ?
+How to build on `amd64` and deploy on `arm64`?
 
-Solutions: see (here)[https://docs.docker.com/build/building/multi-platform/]
+Solutions: see [here](https://docs.docker.com/build/building/multi-platform/)
 
-- using (QEMU)[https://www.stereolabs.com/docs/docker/building-arm-container-on-x86/] to build on your workstation (`x86_64` platform) and run it on an NVIDIA Jetson or VOXL with ARM architecture.
+- using [QEMU](https://www.stereolabs.com/docs/docker/building-arm-container-on-x86/) to build on your workstation (`x86_64` platform) and run it on an NVIDIA Jetson or VOXL with ARM architecture.
 - Multi-arch builds and Github actions for CI: `docker manifest` or `docker buildx`. See [here](https://www.docker.com/blog/multi-arch-build-and-images-the-simple-way/) for instructions and comparisons. 
-- Multi-arch builds and Github actions for CI. [here](https://www.docker.com/blog/multi-arch-build-what-about-gitlab-ci/)
+- Multi-arch builds and Gitlab CI. [here](https://www.docker.com/blog/multi-arch-build-what-about-gitlab-ci/)
 
 se also, [Use Docker to build Docker images](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html) and [IBM GitLab CI](https://developer.ibm.com/tutorials/build-multi-architecture-x86-and-power-container-images-using-gitlab/) and [.gitlab-ci.yml gist](https://gist.github.com/oofnikj/92b705cf6de4df92bdd55c86d0c54e4a)
 
