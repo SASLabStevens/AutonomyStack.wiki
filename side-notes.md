@@ -8,3 +8,8 @@
 
 ### catkin
 [conceptual overview](http://wiki.ros.org/catkin/conceptual_overview)
+
+### .rosinstall
+
+[How exactly does .rosinstall work?
+](https://answers.ros.org/question/9213/how-exactly-does-rosinstall-work/)
