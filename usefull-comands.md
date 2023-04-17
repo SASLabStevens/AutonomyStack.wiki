@@ -69,6 +69,9 @@ se also, [Use Docker to build Docker images](https://docs.gitlab.com/ee/ci/docke
 
 in host:
 ```
+# build
+docker build --tag neoros:v0 --file Dockerfile.noetic --platform=linux/amd64 .
+# takes time
 docker save neoros:v0 | gzip > neoros.tar.gz
 # when it's done run the following
 scp docker/neoros.tar.gz root@172.16.0.30:/data/docker
