@@ -11,6 +11,8 @@
 
 [sourcing](https://answers.ros.org/question/229365/do-i-really-need-to-source-catkin_wsdevelsetupbash/) `source ~/catkin_ws/devel/setup.bash`
 
+catkin_make command not found executing by a dockerfile; [here](https://answers.ros.org/question/312577/catkin_make-command-not-found-executing-by-a-dockerfile/?answer=312730#post-id-312730) and [here](https://robotics.stackexchange.com/questions/21959/docker-dockerfile-bin-bash-catkin-init-workspace-catkin-make-command-not)
+
 ### .rosinstall
 
 [How exactly does .rosinstall work?
