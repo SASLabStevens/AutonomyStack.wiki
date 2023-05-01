@@ -9,6 +9,8 @@
 ### catkin
 [conceptual overview](http://wiki.ros.org/catkin/conceptual_overview)
 
+[sourcing](https://answers.ros.org/question/229365/do-i-really-need-to-source-catkin_wsdevelsetupbash/) `source ~/catkin_ws/devel/setup.bash`
+
 ### .rosinstall
 
 [How exactly does .rosinstall work?
