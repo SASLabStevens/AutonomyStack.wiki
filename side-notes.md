@@ -26,4 +26,4 @@ catkin_make command not found executing by a dockerfile; [here](https://answers.
 
 ROS ([REP 105](https://www.ros.org/reps/rep-0105.html)) uses an x-axis:East, y-axis:North, and the z-axis:Up (ENU) inertial coordinate frame. 
 
-In the SAL LAB' enclosed flight area, the T at the origin specifies the center of the world coordinate defined with the x-axis toward the desks, the y-axis toward the windows, and the z-axis oriented Upward.
+In the SAL LAB' enclosed flight area, the T at the center specifies the origin of the world coordinate defined with the x-axis toward the desks, the y-axis toward the windows, and the z-axis oriented Upward.
