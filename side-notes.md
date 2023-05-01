@@ -13,6 +13,8 @@
 
 catkin_make command not found executing by a dockerfile; [here](https://answers.ros.org/question/312577/catkin_make-command-not-found-executing-by-a-dockerfile/?answer=312730#post-id-312730) and [here](https://robotics.stackexchange.com/questions/21959/docker-dockerfile-bin-bash-catkin-init-workspace-catkin-make-command-not)
 
+[catkin_make install](http://wiki.ros.org/catkin/Tutorials/using_a_workspace#Installing_Packages)
+
 ### .rosinstall
 
 [How exactly does .rosinstall work?
