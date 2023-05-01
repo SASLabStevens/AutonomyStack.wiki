@@ -19,3 +19,11 @@ catkin_make command not found executing by a dockerfile; [here](https://answers.
 
 [How exactly does .rosinstall work?
 ](https://answers.ros.org/question/9213/how-exactly-does-rosinstall-work/)
+
+### Coordinate Frames
+
+[PX4](https://docs.px4.io/main/en/ros/external_position_estimation.html#reference-frames) uses FRD (X Forward, Y Right and Z Down) for the local body frame as well for the reference frame
+
+ROS ([REP 105](https://www.ros.org/reps/rep-0105.html)) uses an x-axis:East, y-axis:North, and the z-axis:Up (ENU) inertial coordinate frame. 
+
+In the SAL LAB' enclosed flight area, the T at the origin specifies the center of the world coordinate defined with the x-axis toward the desks, the y-axis toward the windows, and the z-axis oriented Upward.
