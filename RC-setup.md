@@ -13,7 +13,7 @@ CH 7 on SD: kill switch (null/null/kill <=> up/middle/down)
 
 [[https://github.com/r-bahrami/AutonomyStack/wiki/images/TaranisQX7.png|alt=TaranisQX7_setup]]
 
-For binding or any modifications for flight modes check out the ModalAI's [instructions](https://docs.modalai.com/configure-rc-radio/) and [PX4 Flight Modes Overview](https://docs.px4.io/main/en/getting_started/flight_modes.html#multicopter).
+For binding or any modifications of the settings including the flight modes check out the ModalAI's [instructions](https://docs.modalai.com/configure-rc-radio/) and [PX4 Flight Modes Overview](https://docs.px4.io/main/en/getting_started/flight_modes.html#multicopter).
 
 ### wiring
 use the `SBUS` port of the [FrSky X8R](https://www.frsky-rc.com/product/x8r/) receiver and the VOXL flight core ports as specified [here](https://docs.modalai.com/flight-core-connections/#frsky-receiver-optional).
