@@ -5,7 +5,7 @@
 `systemctl restart voxl-vision-px4`
 
 
-## copy and paste into voxl
+## Copy and paste into VOXL
 ```
 scp sth.txt root@172.16.0.30:~/catkin_ws
 ```
@@ -33,7 +33,7 @@ catkin init
 
 
 
-## docker setup for running Ubuntu and ROS
+## Docker setup for running Ubuntu and ROS
 
 - [configure](https://gitlab.com/voxl-public/voxl-docker-images/roskinetic-docker) the docker support on voxl: `voxl-configure-docker-support.sh` be mindful of the command available on your platform. (it cab be run in w/ and w/o bash)
 
@@ -65,7 +65,7 @@ Solutions: see [here](https://docs.docker.com/build/building/multi-platform/)
 se also, [Use Docker to build Docker images](https://docs.gitlab.com/ee/ci/docker/using_docker_build.html) and [IBM GitLab CI](https://developer.ibm.com/tutorials/build-multi-architecture-x86-and-power-container-images-using-gitlab/) and [.gitlab-ci.yml gist](https://gist.github.com/oofnikj/92b705cf6de4df92bdd55c86d0c54e4a)
 
 
-## save from host and load on VOXL
+## Save from host and load on VOXL
 
 in host:
 ```
@@ -127,32 +127,3 @@ Installed-Time: 236
 
 voxl suite version 0.5 has docker engine ver. [1.9.0](https://docs.docker.com/engine/release-notes/prior-releases/#190-2015-11-03) (2015) 
 
-### network connection and ros
-
-- If you're connected to VOXL over Wi-Fi, you should be able to ping to the VOXL's IP from your PC and vice versa (i.e. ping to your PC's IP from the VOXL)
-
-- setup ROS on the [host PC](https://docs.modalai.com/setup-ros-on-host-pc/) and on the [VOXL](https://docs.modalai.com/setup-ros-on-voxl/) by updating `my_ros_env.sh` located in `/home/root` inside VOXL. your PC's static IP (defined on the router) should be used for the `ROS_MASTER_IP`, and 'ROS_IP' for each platform would be it's IP on the router. then, `roscore` on the PC will make every rostopic available for all robots.
-
-at this stage, if 'roscore' is running in the host PC, `rostopic list` should show the availble topics in the voxl, and vice versa. it's a bi-directional connection. To test,
-
-```
-# in a terminal in the host pc
-$ rostopic pub -r 10 /cmd_vel geometry_msgs/Twist  '{linear:  {x: 1.0, y: 2.0, z: 3.0}, angular: {x: 3.0,y: 2.0,z: 01.0}}'
-# inside voxl
-voxl:~$ rostopic list
-/cmd_vel
-/rosout
-/rosout_agg
-voxl:~$ rostopic echo /cmd_vel 
-linear: 
-  x: 1.0
-  y: 2.0
-  z: 3.0
-angular: 
-  x: 3.0
-  y: 2.0
-  z: 1.0
----
-
-```
-the test should also work the other way around i.e. from VOXL to the host PC.
