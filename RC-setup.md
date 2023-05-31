@@ -11,7 +11,7 @@ CH 6 on SA: Flight mode (Altitude/Manual/Position <=> up/middle/down)
 CH 7 on SD: kill switch (null/null/kill <=> up/middle/down)
 ``` 
 
-[[https://github.com/r-bahrami/AutonomyStack/wiki/images/TaranisQX7.png|alt=TaranisQX7_setup]]
+[[https://github.com/SASLabStevens/AutonomyStack/wiki/images/TaranisQX7.png|alt=TaranisQX7.png]]
 
 For binding or any modifications of the settings including the flight modes check out the ModalAI's [instructions](https://docs.modalai.com/configure-rc-radio/) and [PX4 Flight Modes Overview](https://docs.px4.io/main/en/getting_started/flight_modes.html#multicopter).
 
