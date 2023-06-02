@@ -26,4 +26,5 @@ CH 5 on SA: Flight mode (Altitude/Position/Manual <=> up/middle/down)
 CH 6 on SD: kill switch (Kill/null/kill <=> up/middle/down)
 ``` 
 
-[[https://github.com/SASLabStevens/AutonomyStack/wiki/images/voxl2_rc.jpg|alt=Voxl2_RC.png]]
+![Voxl2 RC](https://github.com/SASLabStevens/AutonomyStack/wiki/images/voxl2_rc.jpg)
+
