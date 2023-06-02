@@ -1,0 +1,1 @@
+**After configuring these packages go to QGC and check the data (plot data and see if they change properly when you move the drone)**
