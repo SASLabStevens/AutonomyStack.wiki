@@ -59,3 +59,22 @@ imu_apps_stereo_lower  for Starling V2 stereo version
 #? 
 
 enter 4
+
+
+## Configure IMU
+
+```
+voxl-configure-imu
+```
+Do you want to reset the config file to factory defaults?
+1) yes
+2) no
+#? 
+enter 1
+
+Do you want to enable the voxl-imu-server
+This is required for visual inertial odometry.
+1) yes
+2) no
+#? 
+enter 1
