@@ -17,3 +17,12 @@ For binding or any modifications of the settings including the flight modes chec
 
 ### wiring
 use the `SBUS` port of the [FrSky X8R](https://www.frsky-rc.com/product/x8r/) receiver and the VOXL flight core ports as specified [here](https://docs.modalai.com/flight-core-connections/#frsky-receiver-optional).
+
+## RC Setup for VOXL2
+
+- The (current) setup for the switches and flight modes is as follows:
+```
+CH 5 on SA: Flight mode (Altitude/Position/Manual <=> up/middle/down)
+CH 6 on SD: kill switch (Kill/null/kill <=> up/middle/down)
+``` 
+
