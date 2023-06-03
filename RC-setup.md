@@ -28,3 +28,15 @@ CH 6 on SD: kill switch (Kill/null/kill <=> up/middle/down)
 
 ![Voxl2 RC](https://github.com/SASLabStevens/AutonomyStack/wiki/images/voxl2_rc.jpg)
 
+<div class="image-container">
+    ![Voxl2 RC](https://github.com/SASLabStevens/AutonomyStack/wiki/images/voxl2_rc.jpg)
+</div>
+
+
+<style>
+.image-container {
+    max-width: 50%;
+}
+</style>
+
+
