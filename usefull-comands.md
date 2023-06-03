@@ -13,6 +13,76 @@ adb
 
 details in [voxl-vision-px4](https://docs.modalai.com/voxl-m500-user-guide-px4/#connect-m500-to-qgroundcontrol)
 
+
+## install, update, & upgrade packages in VOXL
+
+```
+# in voxl
+voxl:/$ voxl-configure-opkg 
+
+Which repository do you want to use?
+stable or development?
+
+1) stable
+2) dev
+#? 1
+
+Done configuring opkg
+run opkg update to pull new repository manifest
+voxl:/$ opkg update
+Downloading http://voxl-packages.modalai.com/stable/Packages.gz.
+wget: server returned error: HTTP/1.1 404 Not Found
+Collected errors:
+ * opkg_download_backend: Failed to download http://voxl-packages.modalai.com/stable/Packages.gz, wget returned 1.
+voxl:/$ ping 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_req=1 ttl=54 time=47.3 ms
+64 bytes from 8.8.8.8: icmp_req=2 ttl=54 time=46.7 ms
+^C
+--- 8.8.8.8 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 999ms
+rtt min/avg/max/mdev = 46.713/47.041/47.370/0.393 ms
+
+```
+
+update the download directory in `/etc/opkg/opkg.conf` and run `opkg update && opkg upgrade`
+
+```
+voxl:/$ vi /etc/opkg/opkg.conf
+voxl:/$ cat /etc/opkg/opkg.conf
+################################################################
+## This file has been automatically generated.
+## Please use voxl-configure-opkg to modify it.
+################################################################
+dest root /
+option lists_dir /var/lib/opkg/lists
+
+# src/gz stable http://voxl-packages.modalai.com/stable # commented on Friday Jun 2, 2023 by Bahrami
+src/gz modalai http://voxl-packages.modalai.com/dists/apq8096/stable/binary-arm64/
+
+voxl:/$ opkg update && opkg upgrade
+```
+
+```
+voxl:/$ opkg upgrade
+Upgrading voxl-tflite-server from 0.1.8 to 0.3.1 on root.
+Installing apq8096-tflite (2.8.3-1) on root.
+Upgrading voxl-camera-server from 0.8.1 to 1.3.5 on root.
+Upgrading voxl-utils from 0.8.5 to 1.2.2 on root.
+Installing apq8096-system-tweaks (0.1.3) on root.
+Not downgrading package libgphoto2 on root from 2.5.26 to 0.0.4.
+Upgrading voxl-suite from 0.5.0 to 0.9.5 on root.
+Collected errors:
+ * check_conflicts_for: The following packages conflict with apq8096-tflite:
+ * check_conflicts_for: 	voxl-tflite * 
+ * check_conflicts_for: The following packages conflict with voxl-camera-server:
+ * check_conflicts_for: 	voxl-utils * 
+ * check_conflicts_for: The following packages conflict with apq8096-system-tweaks:
+ * check_conflicts_for: 	voxl-utils * 
+ * satisfy_dependencies_for: Cannot satisfy the following dependencies for voxl-suite:
+ * 	cci-direct-support *
+```
+
 ## voxl-docker
 
 if `voxl-emulator` does not start and sends an error like this: 
