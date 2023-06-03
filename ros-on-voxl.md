@@ -5,4 +5,8 @@
 -
 
 
+### ROS on VOXL2
+- Before following the step in the link, voxel need to properly connected with internet. (check the internet connection `ping 8.8.8.8`
+
+[setup](https://docs.modalai.com/setup-ros-on-voxl-2/#install-ros) ros on VOXL2.
 
