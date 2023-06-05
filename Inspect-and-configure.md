@@ -14,7 +14,7 @@ This will give the idea of which services are running
 
 ## Configure services
 
-`cd adb shell` (go inside adb platform to avoid the adb shell command every time)
+`adb shell` (go inside adb platform to avoid the adb shell command every time)
 
  ```
   voxl-configure-<pkg_name>
