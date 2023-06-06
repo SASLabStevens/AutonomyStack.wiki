@@ -23,7 +23,7 @@ use the `SBUS` port of the [FrSky X8R](https://www.frsky-rc.com/product/x8r/) re
 - The (current) setup for the switches and flight modes is as follows:
 ```
 CH 5: Flight mode (Altitude/Position/Manual <=> up/middle/down)
-CH 6: kill switch (Kill/null/kill <=> up/middle/down)
+CH 6: kill switch (Kill/null/null <=> up/middle/down)
 ``` 
 
 ![Voxl2 RC](https://github.com/SASLabStevens/AutonomyStack/wiki/images/voxl2_rc.jpg)
