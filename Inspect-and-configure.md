@@ -59,7 +59,7 @@ imu_apps_stereo_lower  for Starling V2 stereo version
 2) imu1_tracking	  4) imu_apps_tracking
 #? 
 
-enter 4
+enter 3
 
 
 ## Configure IMU
