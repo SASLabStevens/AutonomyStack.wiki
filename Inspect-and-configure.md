@@ -82,6 +82,6 @@ This is required for visual inertial odometry.
 
 enter 1
 
-
+refrence for IMU and VIO configuration: https://forum.modalai.com/topic/1068/error-failed-to-initialize-imu0/4
 
 **After configuring these packages go to QGC and check the data (plot data and see if they change properly when you move the drone)**
