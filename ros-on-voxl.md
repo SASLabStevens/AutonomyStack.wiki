@@ -10,8 +10,8 @@
 
 [setup](https://docs.modalai.com/setup-ros-on-voxl-2/#install-ros) ros on VOXL2.
 
-**Launch : **
+**Launch :**
 ``. /opt/ros/melodic/setup.sh``
 
-**run [voxl_mpa_to_ros](https://gitlab.com/voxl-public/voxl-sdk/utilities/voxl-mpa-to-ros) node : **
+**run [voxl_mpa_to_ros](https://gitlab.com/voxl-public/voxl-sdk/utilities/voxl-mpa-to-ros) node :**
 ``roslaunch voxl_mpa_to_ros voxl_mpa_to_ros.launch``
