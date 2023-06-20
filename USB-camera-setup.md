@@ -1,5 +1,5 @@
 
-We use [voxl-uvc-server](https://docs.modalai.com/voxl-uvc-server/) to get video frames in the MPA pipeline and [voxl-streamer] to stream over VLC or QGC.
+We use [voxl-uvc-server](https://docs.modalai.com/voxl-uvc-server/) to get video frames in the MPA pipeline and [voxl-streamer](https://docs.modalai.com/voxl-streamer/) to stream over VLC or QGC.
 
 inside voxl
 
