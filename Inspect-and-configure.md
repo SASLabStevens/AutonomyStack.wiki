@@ -88,4 +88,4 @@ refrence for IMU and VIO configuration: https://forum.modalai.com/topic/1068/err
 
 **After configuring these packages go to QGC and check the data (plot data and see if they change properly when you move the drone)**
 
-**camera file calibration: https://docs.modalai.com/Qualcomm-Flight-RB5-voxl-sdk-upgrade-guide/#backing-up-files**
+**camera file calibration: https://docs.modalai.com/Qualcomm-Flight-RB5-voxl-sdk-upgrade-guide/#backing-up-files  and https://docs.modalai.com/calibrate-cameras/**
