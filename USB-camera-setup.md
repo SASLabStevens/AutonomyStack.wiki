@@ -32,7 +32,7 @@ rb5:~$ sudo systemctl start voxl-streamer
 rb5:~$ sudo systemctl enable voxl-streamer
 ```
 
-Finally, set up the RTSP URL in VLC or QGC as described [here](https://docs.modalai.com/voxl-streamer/#streaming-uvc-cameras-from-voxl-uvc-server). **Note that the IP of the VOXL follows the subnet we have allocated on the router**. Also, the bitrate can be set up.
+Finally, set up the RTSP URL in VLC or QGC as described [here](https://docs.modalai.com/voxl-streamer/#streaming-uvc-cameras-from-voxl-uvc-server) (example: `rtsp://172.16.0.70:8900/live` in VLC or [video_stream_opencv](https://github.com/ros-drivers/video_stream_opencv)). **Note that the IP of the VOXL follows the subnet we have allocated on the router**. Also, the bitrate can be set up.
 
 
 ## VOXL's default camera calibration
