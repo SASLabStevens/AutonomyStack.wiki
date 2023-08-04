@@ -36,5 +36,57 @@ angular:
 ```
 the test should also work the other way around i.e. from VOXL to the host PC.
 
+### RB5 Platform
+
+here is a temporary solution to stop MAC randomization in the [RB5 drone Platform](https://docs.modalai.com/qualcommflightrb5/).
+
+**wait up for 5 seconds every time you power up the drone.** 
+
+```
+# inside the drone's bash terminal
+rb5:/$ cd home/root/ && touch setup_staticIP.sh
+rb5:/$ vi setup_staticIP.sh
+```
+add the following lines (modify if needed) and save the files. Use `i` key to insert the editing mode of the vim and to save the changes press `Esc` followed by `:wq`.
+```
+#!/bin/bash
+
+DRONE_IP='172.16.0.33'
+ROUTER_IP='172.16.0.1'
+
+NETMASK='255.255.255.0'
+
+INTERFACE='wlan0'
+
+ifconfig $INTERFACE down
+ifconfig $INTERFACE $DRONE_IP netmask $NETMASK up
+
+ip route add default via $ROUTER_IP dev $INTERFACE
+```
+Then, run `chmod +x setup_staticIP.sh`.
+
+Now, we put the bash commands into a service:
+ 
+```
+rb5:/$ cd /etc/systemd/system && touch setup_staticIP.service
+rb5:/$ vi setup_staticIP.service
+```
+copy the following into the `setup_staticIP.service` and save.
+```
+[unit]
+After=sdsprpcd.service
+Requires=sdsprpcd.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/bin/sleep 5
+ExecStart=/home/root/setup_staticIP.sh
+
+[Install]
+WantedBy=default.target
+```
+
+
+
 
 
