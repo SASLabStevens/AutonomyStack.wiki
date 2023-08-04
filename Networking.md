@@ -73,9 +73,8 @@ rb5:/$ vi setup_staticIP.service
 ```
 copy the following into the `setup_staticIP.service` and save.
 ```
-[unit]
-After=sdsprpcd.service
-Requires=sdsprpcd.service
+[Unit]
+After=dnsmasq.service
 
 [Service]
 Type=oneshot
