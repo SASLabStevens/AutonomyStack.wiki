@@ -10,7 +10,7 @@ ToDo
 
 - If you're connected to VOXL with Wi-Fi over a LAN, you should be able to ping to the VOXL's IP from your PC and vice versa (i.e. ping to your PC's IP from the VOXL)
 
-- setup ROS on the [host PC](https://docs.modalai.com/setup-ros-on-host-pc-0_9/) and on the [VOXL](https://docs.modalai.com/setup-ros-on-voxl-0_9/) by updating `my_ros_env.sh` located in `/home/root` inside VOXL. your PC's static IP (defined on the router) should be used for the `ROS_MASTER_IP`, and 'ROS_IP' for each platform would be its IP on the router. Then, `roscore` on the PC will make every rostopic available for all robots.
+- setup ROS on the [host PC](https://docs.modalai.com/setup-ros-on-host-pc-0_9/) and on the [VOXL](https://docs.modalai.com/setup-ros-on-voxl-0_9/) by updating `my_ros_env.sh` located in `/home/root` inside VOXL. your PC's static IP (defined on the router) should be used for the `ROS_MASTER_IP`, and `ROS_IP` for each platform would be its IP on the router. Then, `roscore` on the PC will make every rostopic available for all robots.
 
 At this stage, if `roscore` is running in the host PC, `rostopic list` should show the available topics in the VOXL, and vice versa. It's a bi-directional connection. To test,
 
