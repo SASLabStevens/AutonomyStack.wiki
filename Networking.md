@@ -84,7 +84,7 @@ ExecStart=/home/root/setup_staticIP.sh
 [Install]
 WantedBy=default.target
 ```
-
+Finally, use `systemctl start setup_staticIP` to start the service and then `systemctl enable setup_staticIP` to configure the system to start the service at next reboot. Check up the status by `systemctl status setup_staticIP`.
 
 
 
