@@ -21,6 +21,7 @@ catkin_make command not found executing by a dockerfile; [here](https://answers.
 ](https://answers.ros.org/question/9213/how-exactly-does-rosinstall-work/)
 
 ### Coordinate Frames
+[VOXL](https://docs.modalai.com/configure-extrinsics/) uses FRD (X Forward, Y Right and Z Down) for the body-fixed frame (the same as PX4) to publish the IMU data and the camera coord. frame is set as X to the right, Y down, and Z out the front of the lens (the same as OpenCV).
 
 [PX4](https://docs.px4.io/main/en/ros/external_position_estimation.html#reference-frames) uses FRD (X Forward, Y Right and Z Down) for the local body frame as well for the reference frame
 
